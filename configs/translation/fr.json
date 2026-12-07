@@ -1318,6 +1318,7 @@
   "analyzer.results.save.leftInReview": "These selected results were not saved and are still in review: {rows}. Follow the guidance on each row, then save again.",
   "analyzer.results.save.leftInReview.placement": "{row}: choose its analysis or order, or explain the patient mismatch in the note",
   "analyzer.results.save.leftInReview.specimen": "{row}: choose its sample type",
+  "analyzer.results.save.leftInReview.unknownValue": "{row}: its value is not one of the test's answers; map the value on the analyzer's mapping page",
   "analyzer.results.held.otherGuidance": "Ces résultats doivent être résolus avant acceptation. Suivez les instructions de chaque ligne pour vérifier les mappages, résoudre un contrôle ou retirer une série échouée de la revue.",
   "analyzer.placement.chooseSpecimen.help": "Choisissez l'échantillon utilisé pour cette analyse. Les analyses enregistrées ensemble doivent accepter le même type d'échantillon.",
   "analyzer.placement.state.AWAITING_SPECIMEN": "Décision sur l'échantillon requise",
