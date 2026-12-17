@@ -1842,6 +1842,7 @@
   "label.referOut.column.tests": "Analyses",
   "label.referOut.dispatch.error": "Echec pour envoyer la demande de consultation.",
   "label.referOut.dispatch.notSaved": "Enregistrez la demande de consultation avant de l'envoyer.",
+  "label.referOut.dispatch.partial": "Dispatched {sent} of {total} referrals of this sample. Not dispatched: {error}",
   "label.referOut.dispatch.success": "La demande a été transmise.",
   "label.referOut.empty.subtitle": "Les échantillons apparaissent ici une fois qu'ils ont été enregistrés. Veuillez d'abord enregistrer la commande pour pouvoir envoyer les échantillons.",
   "label.referOut.empty.title": "Aucun échantillon n'est disponible pour une demande d'analyse",
