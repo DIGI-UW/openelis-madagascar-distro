@@ -3543,6 +3543,7 @@
   "header.icon.menu.pin": "Épingler le menu",
   "header.icon.menu.unpin": "Désépingler le menu",
   "header.icon.notifications": "Notifications",
+  "header.icon.notifications.unread": "Notifications, {count} unread",
   "header.icon.search": "Rechercher",
   "header.icon.user": "Utilisateur",
   "header.label.ARV": "ARV-initial",
